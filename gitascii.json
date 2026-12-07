@@ -5,8 +5,8 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 296,
-        "y": 102
+        "x": 280,
+        "y": 106
       },
       "size": {
         "width": 504,
@@ -14,7 +14,21 @@
       },
       "config": {
         "animationType": "scan-lines",
-        "animationPreviewKey": 3
+        "animationPreviewKey": 3,
+        "showFollowing": false,
+        "showJoined": false,
+        "showStatus": false,
+        "showTimezone": false,
+        "showPronouns": false,
+        "showAchievements": false,
+        "showHighlights": false,
+        "showGithub": true,
+        "showWebsite": false,
+        "showTwitter": false,
+        "showEmail": false,
+        "showOrgs": false,
+        "showGists": false,
+        "showContactSection": false
       },
       "locked": false,
       "visible": true,
@@ -255,7 +269,9 @@
         "width": 800,
         "height": 30
       },
-      "config": {},
+      "config": {
+        "accentColor": "#4dda0a"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 10
@@ -272,7 +288,9 @@
         "width": 800,
         "height": 30
       },
-      "config": {},
+      "config": {
+        "accentColor": "#4dda0a"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 11
@@ -311,7 +329,9 @@
       },
       "config": {
         "animationType": "scan-lines",
-        "animationPreviewKey": 2
+        "animationPreviewKey": 2,
+        "color": "181717",
+        "textColor": "#f0f0f0"
       },
       "locked": false,
       "visible": true,
@@ -31993,7 +32013,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796641905417_zzovp",
-    "updatedAt": "2026-12-07T11:11:53.983Z"
+    "revision": "rev_1796652958053_jtwbs",
+    "updatedAt": "2026-12-07T14:16:04.677Z"
   }
 }
