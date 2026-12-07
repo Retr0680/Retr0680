@@ -12,7 +12,10 @@
         "width": 504,
         "height": 280
       },
-      "config": {},
+      "config": {
+        "animationType": "scan-lines",
+        "animationPreviewKey": 3
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
@@ -29,7 +32,10 @@
         "width": 536,
         "height": 160
       },
-      "config": {},
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 6
+      },
       "locked": false,
       "visible": true,
       "zIndex": 2,
@@ -58,7 +64,9 @@
           "cpp"
         ],
         "theme": "dark",
-        "perLine": 4
+        "perLine": 4,
+        "animationType": "scan-lines",
+        "animationPreviewKey": 2
       },
       "locked": false,
       "visible": true,
@@ -91,7 +99,9 @@
           "██  ▀██▄ ██          ██    ██  ▀██▄ ██ ▄  ██",
           "██    ██ ████████    ██    ██    ██  ▀████▀ "
         ],
-        "accentColor": "#4dda0a"
+        "accentColor": "#4dda0a",
+        "animationType": "scan-lines",
+        "animationPreviewKey": 12
       },
       "locked": false,
       "visible": true,
@@ -225,7 +235,9 @@
           "instagram": "https://instagram.com/retr0_680",
           "discord": "https://discord.com/users/793387363513401346",
           "youtube": "https://www.youtube.com/c/retr0_680"
-        }
+        },
+        "animationType": "scan-lines",
+        "animationPreviewKey": 3
       },
       "locked": false,
       "visible": true,
@@ -277,7 +289,10 @@
         "width": 800,
         "height": 250
       },
-      "config": {},
+      "config": {
+        "animationType": "scan-lines",
+        "animationPreviewKey": 2
+      },
       "locked": false,
       "visible": true,
       "zIndex": 12
@@ -294,7 +309,10 @@
         "width": 200,
         "height": 96
       },
-      "config": {},
+      "config": {
+        "animationType": "scan-lines",
+        "animationPreviewKey": 2
+      },
       "locked": false,
       "visible": true,
       "zIndex": 13
@@ -31951,7 +31969,9 @@
         "stagger": 0.11,
         "rowDur": 0.11,
         "staticMode": false,
-        "lockAspectRatio": true
+        "lockAspectRatio": true,
+        "charset": "dense",
+        "showTitle": false
       },
       "locked": false,
       "visible": true,
@@ -31973,7 +31993,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796641632256_bi13d",
-    "updatedAt": "2026-12-07T11:07:17.900Z"
+    "revision": "rev_1796641905417_zzovp",
+    "updatedAt": "2026-12-07T11:11:53.983Z"
   }
 }
