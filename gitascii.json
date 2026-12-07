@@ -1,5 +1,4 @@
 {
-  "username": "Retr0680",
   "widgets": [
     {
       "widgetId": "ascii-art",
@@ -11834,10 +11833,5 @@
     "templateStyle": "native",
     "transparentBackground": false
   },
-  "templateId": "terminal",
-  "profileSlug": "default",
-  "metadata": {
-    "revision": "rev_1796641004038_crugz",
-    "updatedAt": "2026-12-07T10:56:49.396Z"
-  }
+  "templateId": "terminal"
 }
